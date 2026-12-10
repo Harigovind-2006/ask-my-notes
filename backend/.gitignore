@@ -1,0 +1,19 @@
+# .env files — never commit these
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Allow template files
+!.env.example
+!.env.sample
+
+
+.venv/
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
