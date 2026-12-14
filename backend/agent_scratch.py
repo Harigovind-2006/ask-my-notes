@@ -62,6 +62,6 @@ def run_agent(question, max_steps=6):
 if __name__ == "__main__":
     while True:
         question = input("\nYou: ")
-        if question.lower() in ("quit", "exit"):
+        if question.lower() in ("quit", "exit","stop"):
             break
         print("Agent:", run_agent(question))
