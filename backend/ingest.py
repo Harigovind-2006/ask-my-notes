@@ -37,3 +37,4 @@ if __name__ == "__main__":
         if file.lower().endswith(".pdf"):
             add_pdf(os.path.join("docs", file))
     print("Total pieces in the notes box:", collection.count())
+    
