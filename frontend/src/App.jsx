@@ -1,5 +1,7 @@
 import { useState } from "react";
 import "./App.css";
+import Voice from "./Voice";
+
 
 const API = "http://localhost:8000";
 
@@ -105,7 +107,7 @@ function App() {
           📎 PDF
           <input type="file" accept=".pdf" hidden onChange={uploadPdf} />
         </label>
-
+       <Voice/>
       </div>
     </div>
   );

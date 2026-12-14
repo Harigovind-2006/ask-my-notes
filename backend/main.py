@@ -10,6 +10,8 @@ from fastapi import UploadFile
 from ingest import add_pdf
 from agent_langchain import ask_agent
 
+# ---------- DAY 3: the live voice door ----------
+from voice import router as voice_router
 
 
 
@@ -70,3 +72,4 @@ def agent(q: Question):
     answer, steps = ask_agent(q.question)
     return {"answer": answer, "steps": steps}
 
+app.include_router(voice_router)
