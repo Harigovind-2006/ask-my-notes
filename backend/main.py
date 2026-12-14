@@ -8,6 +8,9 @@ from groq import Groq
 from ingest import collection
 from fastapi import UploadFile
 from ingest import add_pdf
+from agent_langchain import ask_agent
+
+
 
 
 load_dotenv()                                  # read the .env file
@@ -61,3 +64,9 @@ def upload(file: UploadFile):
         f.write(file.file.read())
     count = add_pdf(path)
     return {"message": f"Added {name} ({count} pieces). Ask me!"}
+
+@app.post("/agent")
+def agent(q: Question):
+    answer, steps = ask_agent(q.question)
+    return {"answer": answer, "steps": steps}
+
