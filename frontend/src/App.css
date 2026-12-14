@@ -18,3 +18,5 @@ h1 { color: #2d1f66; text-align: center; }
   background: #ffc94d; font-weight: bold; cursor: pointer; }
 .upload { padding: 14px; border-radius: 12px; background: white;
   border: 1px solid #cfc4f4; cursor: pointer; }
+.top { display: flex; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.mode { display: flex; gap: 6px; align-items: center; font-weight: 600; color: #2d1f66; }
